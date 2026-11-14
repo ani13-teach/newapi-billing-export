@@ -1,0 +1,8 @@
+.test-output/
+node_modules/
+*.csv
+*.har
+.env
+.env.*
+*.log
+*.tmp

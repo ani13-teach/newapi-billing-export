@@ -1,0 +1,14 @@
+{
+  "name": "newapi-billing-export",
+  "version": "1.0.2",
+  "private": true,
+  "description": "手动导出 New API 多页账单为 CSV 的浏览器用户脚本",
+  "scripts": {
+    "check": "node --check newapi-billing-export.user.js && node --check tests/browser-smoke.cjs",
+    "test": "node tests/browser-smoke.cjs",
+    "test:position": "node tests/browser-smoke.cjs --position-only"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

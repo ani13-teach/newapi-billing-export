@@ -2,6 +2,11 @@
   "name": "newapi-billing-export",
   "version": "1.0.2",
   "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ani13-teach/newapi-billing-export.git"
+  },
   "description": "手动导出 New API 多页账单为 CSV 的浏览器用户脚本",
   "scripts": {
     "check": "node --check newapi-billing-export.user.js && node --check tests/browser-smoke.cjs",

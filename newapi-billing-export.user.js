@@ -1,6 +1,8 @@
 // ==UserScript==
 // @name         New API 账单导出 CSV
 // @namespace    local.newapi.billing-export
+// @license      MIT
+// @homepageURL  https://github.com/ani13-teach/newapi-billing-export
 // @version      1.0.2
 // @description  手动启动，按当前查询条件读取全部账单并导出 CSV。
 // @match        https://*/*
